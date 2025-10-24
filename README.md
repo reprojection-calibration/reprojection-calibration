@@ -1,3 +1,5 @@
-## The future is calibrated
+## The Future is Calibrated
 
-[![Reprojection Calibration's Github Statistics](https://github-readme-stats.vercel.app/api?username=reprojection-calibration)](https://github.com/anuraghazra/github-readme-stats)
+[![Github Statistics](https://github-readme-stats.vercel.app/api?username=reprojection-calibration)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reprojection-calibration)](https://github.com/anuraghazra/github-readme-stats)
